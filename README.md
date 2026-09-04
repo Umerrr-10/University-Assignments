@@ -1,32 +1,32 @@
-# University Assignment & Project Solutions
+# University Assignments
 
-A comprehensive, organized archive of academic assignments, coursework solutions, laboratory implementations, and practical projects completed throughout my undergraduate studies in **Artificial Intelligence**.
+A comprehensive, organized archive of **university assignments and their solutions** completed throughout my undergraduate studies in **Artificial Intelligence**.
 
 ## 📌 Overview
 
-This repository serves as a long term record of my academic journey, technical development, and practical learning throughout my degree. It contains source code, assignment solutions, laboratory work, algorithm implementations, project files, and other academic material organized according to their respective semesters.
+This repository serves as a long term record of my university assignments and academic work completed during my degree. It contains assignment questions, solutions, source code, implementations, and related materials organized according to their respective semesters.
 
-The repository currently includes completed academic work from **Semester 1 through Semester 6**, while **Semester 7 and Semester 8** will be added as I progress through the remaining semesters.
+The repository currently includes assignments from **Semester 1 through Semester 6**, while **Semester 7 and Semester 8** will be added as I progress through the remaining semesters.
 
-This repository is intended to remain as a continuous academic archive that documents my learning, development, and technical growth throughout my undergraduate education and beyond.
+This repository is intended to remain as a continuous archive of my university assignments throughout my undergraduate education.
 
-## 🚀 Academic & Technical Scope
+## 🚀 Assignment Scope
 
-The implementations within this repository cover a wide range of subjects and technical domains from the undergraduate Artificial Intelligence curriculum:
+The assignments in this repository cover various subjects studied throughout my undergraduate Artificial Intelligence degree, including:
 
-* **Artificial Intelligence & Search:** Uninformed and informed search algorithms such as A*, Greedy Best First Search, BFS, and DFS, along with problem solving, path planning, and intelligent decision making.
+* **Artificial Intelligence:** Search algorithms, problem solving, knowledge representation, reasoning, and intelligent systems.
 
-* **Machine Learning & Data Science:** Data preprocessing, exploratory data analysis, feature engineering, supervised learning, model training, evaluation, and practical data analysis.
+* **Machine Learning:** Data preprocessing, supervised learning, unsupervised learning, model training, evaluation, and machine learning algorithms.
 
-* **Deep Learning & Computer Vision:** Neural network architectures including ANN, CNN, LeNet 5, AlexNet, VGG16, MobileNetV2, RNN, LSTM, and related computer vision and sequential data processing techniques.
+* **Deep Learning:** Artificial neural networks, convolutional neural networks, recurrent neural networks, LSTM, and other deep learning concepts.
 
-* **Natural Language Processing:** Text preprocessing, TF IDF, word embeddings, language models, classification, sequence models, and transformer based approaches.
+* **Computer Vision:** Image processing, image classification, feature extraction, object related tasks, and computer vision techniques.
 
-* **Core Systems & Infrastructure:** Operating system concepts, process management, synchronization, memory management, resource allocation, and other systems related implementations.
+* **Natural Language Processing:** Text preprocessing, feature extraction, word representations, classification, sequence models, and language processing techniques.
 
-* **Data Management & Web Applications:** Database concepts, SQL, data handling, interactive visualization, web based applications, APIs, and AI integrated applications.
+* **Data Science & Data Mining:** Data analysis, preprocessing, exploratory analysis, data mining techniques, and predictive modelling.
 
-* **Programming & Algorithms:** Programming fundamentals, object oriented programming, data structures, algorithms, problem solving, and practical implementations across multiple programming languages.
+* **Programming & Computer Science:** Programming fundamentals, object oriented programming, data structures, algorithms, databases, operating systems, and other core computing subjects.
 
 ## 📚 Semester Coverage
 
@@ -41,26 +41,26 @@ The implementations within this repository cover a wide range of subjects and te
 | Semester 7 | Upcoming  |
 | Semester 8 | Upcoming  |
 
-The repository will be updated continuously as new assignments, laboratory tasks, projects, and academic work are completed.
+The repository will be updated continuously as I complete assignments in the upcoming semesters.
 
 ## 🛠 Tools & Technologies
+
+The assignments in this repository have been completed using different programming languages, libraries, frameworks, and development environments depending on the requirements of each assignment.
 
 * **Languages:** Python, C++, Java, JavaScript, HTML5/CSS3, SQL
 
 * **AI & Machine Learning:** TensorFlow, Keras, PyTorch, OpenCV, NumPy, Pandas, Scikit Learn
 
-* **Data & Visualization:** Matplotlib, Plotly, Power BI
-
-* **Web & APIs:** Flask, REST APIs, JavaScript
+* **Data & Visualization:** Matplotlib, Plotly
 
 * **Development Environment:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Linux
 
 ## 📁 Repository Organization
 
-All academic work is organized according to the semester in which it was completed.
+All assignments are organized according to the semester in which they were completed.
 
 ```text
-University Assignment & Project Solutions
+University Assignments
 │
 ├── Semester 1
 ├── Semester 2
@@ -72,34 +72,34 @@ University Assignment & Project Solutions
 └── Semester 8
 ```
 
-This structure will remain consistent as the repository grows, making it easier to locate assignments and track academic progress over time.
+This structure makes it easy to locate assignments from a specific semester and provides a clear record of my academic work throughout the degree.
 
 ## 🎯 Purpose
 
-This repository is maintained as a personal academic archive, learning record, and reference for my undergraduate journey.
+This repository is maintained as a **personal academic archive and reference** for my university assignments.
 
-It provides a structured history of the concepts I have studied and the practical solutions I have developed throughout my degree, from foundational programming and computer science concepts to advanced Artificial Intelligence and Machine Learning applications.
+It provides a structured record of the assignments I have completed during my undergraduate studies and allows me to track my academic progress over time.
 
-The repository may also serve as a reference for reviewing my technical progression and the practical work completed during my academic career.
+The repository also helps preserve my previous assignment solutions for future reference and learning.
 
 ## 🔄 Long Term Maintenance
 
-This repository is intended to be maintained throughout my undergraduate studies and beyond.
+This repository will be maintained throughout my undergraduate studies.
 
-New academic assignments, laboratory implementations, projects, experiments, and relevant coursework will be added to the appropriate semester or category as my academic journey continues.
+As I progress through the remaining semesters, new assignments and their solutions will be added to the appropriate semester folder.
 
 **Completed:** Semester 1 through Semester 6
 **Upcoming:** Semester 7 and Semester 8
-**Future:** Continued updates as relevant academic and learning work develops
+**Future:** Continued addition of university assignments throughout my academic journey
 
 ## 📜 Usage & Academic Integrity
 
-This repository is maintained primarily for personal reference, academic documentation, learning, portfolio presentation, and tracking professional growth over time.
+This repository is maintained primarily for **personal reference, academic documentation, and learning**.
 
-> **Notice:** If you are a student reviewing this material, please use it responsibly and follow your institution's academic integrity policies. Do not submit the solutions or implementations in this repository as your own original academic work.
+> **Notice:** If you are a student reviewing this repository, please use the material responsibly and follow your institution's academic integrity policies. Do not submit the assignments or solutions in this repository as your own original academic work.
 
 ## 👨‍💻 About
 
-I am an undergraduate **Artificial Intelligence** student with an interest in **Data Analytics, Data Science, Machine Learning, Deep Learning, and Artificial Intelligence**.
+I am an undergraduate **Artificial Intelligence** student.
 
-This repository represents my academic learning, practical implementations, and technical development throughout my undergraduate journey.
+This repository represents the assignments and academic solutions I have completed throughout my undergraduate degree.
